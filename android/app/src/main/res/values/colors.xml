@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#0865c0</color>
+    <color name="colorPrimaryDark">#05519d</color>
+    <color name="colorAccent">#c82506</color>
+    <color name="transparent">#00000000</color>
+    <color name="colorPrimaryDark_Transparent">#80000000</color>
+    <!-- Login Colors-->
+    <color name="login_background">#0865c0</color>
+    <color name="login_lable_grey">#333333</color>
+    <color name="black">#000000</color>
+    <color name="hint_color">#D5D6D8</color>
+    <color name="bar_color">#ebebeb</color>
+    <color name="button_color">#c82506</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="app_background_blue">#3fadeb</color>
+    <color name="navigator">#FAFAFAFA</color>
+    <color name="app_background">#FFFFFF</color>
+
+    <color name="edit_text_color">#B3B8CB</color>
+    <color name="light_light_gray">#f6faf9</color>
+    <color name="hint_border_grey">#aaaead</color>
+    <color name="outing_border_grey">#d5d9d8</color>
+    <color name="light_gray_transparent">#80D5D6D8</color>
+    <color name="Spinner_text_view_hint_color">#D5D6D8</color>
+    <color name="cardview_bg">#eef0f2</color>
+    <color name="royalblue">#0661bc</color>
+    <color name="darkgrey">#53585f</color>
+    <color name="woodenColor">#e48a3e</color>
+    <color name="woodenPrepaidColor">#36ce93</color>
+    <color name="sp_blue">#51a7f9</color>
+    <color name="sp_green">#00b04f</color>
+    <color name="sp_red">#fe0707</color>
+    <color name="lightGrey_unselected">#dcdee0</color>
+    <color name="darkGrey_selected">#a6aaa9</color>
+    <color name="viewBarColor">#e8ebed</color>
+    <color name="dialogBackground">#FFFFFF</color>
+    <color name="material_black">#212121</color>
+
+    !--Custom Camera-->
+    <color name="colorCameraExtraImages">#A8194B</color>
+</resources>

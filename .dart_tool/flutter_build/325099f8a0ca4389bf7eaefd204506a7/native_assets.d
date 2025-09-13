@@ -1,0 +1,1 @@
+ C:\\WebXPressApps\\FlutterApp\\WebXpertVelocity\\.dart_tool\\flutter_build\\325099f8a0ca4389bf7eaefd204506a7\\native_assets.yaml: 

@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "210576287644",
+    "project_id": "webxpertvelocity",
+    "storage_bucket": "webxpertvelocity.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:210576287644:android:e1fa2263fd034db84f4a59",
+        "android_client_info": {
+          "package_name": "com.webx.newwebxvelocity"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB4l1mXnSXbki_5o_yRqFRNg8ZZxTzFrTM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:210576287644:android:6341649a2c30f8ee4f4a59",
+        "android_client_info": {
+          "package_name": "com.webx.webxpertvelocity"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB4l1mXnSXbki_5o_yRqFRNg8ZZxTzFrTM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:210576287644:android:c55af4dd2ef877db4f4a59",
+        "android_client_info": {
+          "package_name": "com.webx.webxpress"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB4l1mXnSXbki_5o_yRqFRNg8ZZxTzFrTM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

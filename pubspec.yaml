@@ -1,0 +1,78 @@
+name: webxpertvelocity
+description: "webxpert velocity."
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+#version: 0.0.1 #PLayStore
+#version: 2.1.2 #Live
+version: 1.2.3 #BETA
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.2
+  geolocator: ^12.0.0
+  permission_handler: ^11.0.1
+  get: ^4.6.6
+  package_info_plus: ^4.2.0
+  shared_preferences: ^2.2.1
+  flutter_animate: ^4.5.0
+  intl: ^0.19.0
+  easy_loading_button: ^0.3.2
+  dio: ^5.3.4
+  shimmer: ^3.0.0
+  smooth_page_indicator: ^1.1.0
+  flutter_svg: ^2.0.7
+  calendar_date_picker2: ^0.3.6
+  path_provider: ^2.1.2
+  device_info_plus: 10.1.2
+  archive: ^3.3.7
+  flutter_email_sender: ^6.0.2
+  firebase_core: ^2.25.4
+  firebase_crashlytics: ^3.4.14
+  url_launcher: ^6.2.4
+  step_progress_indicator: ^1.0.2
+  fluttertoast: ^8.2.4
+  sliding_up_panel: ^2.0.0+1
+  realm: ^3.4.1
+  image_picker: ^1.0.7
+  image: ^4.1.7
+  win32: ^5.5.1
+  syncfusion_flutter_charts: ^28.1.36
+  syncfusion_flutter_signaturepad: ^28.1.36
+  loading_indicator: ^3.1.1
+  google_maps_flutter: ^2.5.2
+  lottie: ^2.7.0
+  pin_code_fields: ^8.0.1
+  dropdown_search: ^5.0.6
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.13.1
+  flutter_lints: ^2.0.0
+
+flutter_launcher_icons:
+    android: "launcher_icon"
+    ios: true
+    image_path: "assets/images/applogo.png"
+    min_sdk_android: 21 # android min sdk min:16, default 21
+
+# The following section is specific to Flutter packages.
+flutter:
+
+  # the material Icons class.
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/images/ship.svg
+    - assets/images/camera.svg
+    - assets/lottiefiles/slack_app_loader.json
+
+
